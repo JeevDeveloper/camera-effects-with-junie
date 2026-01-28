@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram-like Camera Filters</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Camera Filters App</h1>
+
+        <div class="video-container">
+            <video id="video" autoplay playsinline></video>
+            <canvas id="canvas"></canvas>
+        </div>
+
+        <div class="filters-container">
+            <h2>Select a Filter</h2>
+            <div class="filter-options">
+                <button class="filter-btn active" data-filter="normal">Normal</button>
+                <button class="filter-btn" data-filter="grayscale">Grayscale</button>
+                <button class="filter-btn" data-filter="sepia">Sepia</button>
+                <button class="filter-btn" data-filter="invert">Invert</button>
+                <button class="filter-btn" data-filter="saturate">Saturate</button>
+                <button class="filter-btn" data-filter="blur">Blur</button>
+                <button class="filter-btn" data-filter="brightness">Brightness</button>
+                <button class="filter-btn" data-filter="contrast">Contrast</button>
+                <button class="filter-btn" data-filter="pixelate">Pixelate</button>
+                <button class="filter-btn" data-filter="halftone">Halftone</button>
+            </div>
+
+            <div id="pixelate-controls" class="filter-controls" style="display: none;">
+                <label for="pixel-size">Pixel Size:</label>
+                <input type="range" id="pixel-size" min="1" max="50" value="10" class="slider">
+                <span id="pixel-size-value">10</span>
+            </div>
+
+            <div id="halftone-controls" class="filter-controls" style="display: none;">
+                <label for="dot-size">Dot Size:</label>
+                <input type="range" id="dot-size" min="1" max="20" value="5" class="slider">
+                <span id="dot-size-value">5</span>
+            </div>
+        </div>
+
+        <div class="error-message" id="error-message"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
